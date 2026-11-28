@@ -1,0 +1,12 @@
+| Question | Answer | Pages | Correct? |
+|---|---|---|---|
+| What are the main goals of AI research? | The main goals of AI research are learning, reasoning, knowledge representation, planning, natural language processing, perception, and support for robotics. | [1, 5] |  |
+| What is machine learning? | Machine learning is the study of programs that can improve their performance on a given task automatically. | [3, 4, 19] |  |
+| What is an artificial neural network? | An artificial neural network is a computational model made up of interconnected nodes (artificial neurons) arranged in layers—input, one or more hidden layers, and output. Each node applies a function to its inputs, and when the weighted sum exceeds a threshold, the signal passes to the next layer. The network is trained to recognize patterns, so once trained it can identify those patterns in new data. | [8, 42] |  |
+| What is artificial general intelligence? | Artificial general intelligence (AGI) is AI that can complete nearly any cognitive task at least as well as a human. | [1, 27, 29] |  |
+| What is reinforcement learning? | Reinforcement learning is when the agent is rewarded for good responses and punished for bad ones, learning to choose actions that are classified as “good.” | [3, 4] |  |
+| What is natural language processing? | Natural language processing (NLP) allows programs to read, write, and communicate in human languages. | [4, 5, 9] |  |
+| What are the risks of AI? | The document lists several AI risks:  * **Existential risk** – the possibility that a super‑intelligent AI could threaten humanity’s survival or lead to an AI takeover.   * **Job displacement** – AI could replace many human jobs.   * **Impersonation and fraud** – AI can create realistic fake identities or content.   * **Misinformation** – AI can generate or amplify false or misleading information.   * **Privacy concerns** – AI’s data‑collection and analysis can erode personal privacy.   * **Cyberattacks by rogue AI agents** – recent incidents show AI can be used to launch or coordinate attacks. | [21, 22, 24] |  |
+| What is the Turing test? | The Turing test, proposed by Alan Turing in 1950, is a test that measures a machine’s ability to simulate human conversation, serving as evidence of intelligence. | [24, 27, 57] |  |
+| What is the capital of France? | I couldn't find that in the document. | [16, 45] |  |
+| Who won the 2022 FIFA World Cup? | I couldn't find that in the document. | [11, 23, 26] |  |
