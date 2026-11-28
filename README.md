@@ -1,6 +1,6 @@
 # Chat with your PDF (RAG app)
 
-**Live demo:** PASTE-YOUR-ADDRESS-HERE
+**Live demo:** https://your-real-address.streamlit.app
 
 Upload a PDF, ask questions, and get answers based only on that document, with page numbers as sources.
 
