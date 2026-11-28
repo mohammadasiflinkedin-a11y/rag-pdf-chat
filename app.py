@@ -71,6 +71,7 @@ def ask(collection, client, question):
 
 
 client = get_client()
+st.sidebar.caption(f"Key check: {(os.environ.get('GROQ_API_KEY') or st.secrets.get('GROQ_API_KEY', ''))[:4]!r}, length {len(os.environ.get('GROQ_API_KEY') or st.secrets.get('GROQ_API_KEY', ''))}")
 if client is None:
     st.error("GROQ_API_KEY not found. Check your .env file.")
     st.stop()
