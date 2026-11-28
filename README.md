@@ -1,5 +1,7 @@
 # Chat with your PDF (RAG app)
 
+**Live demo:** PASTE-YOUR-ADDRESS-HERE
+
 Upload a PDF, ask questions, and get answers based only on that document, with page numbers as sources.
 
 
@@ -18,8 +20,8 @@ Language models can make up answers. This app retrieves the relevant parts of a 
 ## Results
 Tested on a Wikipedia PDF on artificial intelligence with 10 questions (8 answerable, 2 not in the document).
 
-- Answerable questions: FILL IN of 8 correct
-- Off-topic questions correctly refused: FILL IN of 2
+- Answerable questions: 8 of 8 correct
+- Off-topic questions correctly refused: 2 of 2
 
 Full table: [evaluation_results.md](evaluation_results.md)
 
