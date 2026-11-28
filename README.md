@@ -2,7 +2,6 @@
 
 Upload a PDF, ask questions, and get answers based only on that document, with page numbers as sources.
 
-![Demo](demo.png)
 
 ## Problem
 Language models can make up answers. This app retrieves the relevant parts of a document first and tells the model to answer only from them, so answers can be checked.
@@ -40,6 +39,6 @@ streamlit run app.py
 ```
 
 ## What I'd improve next
-FILL IN one or two ideas (for example: compare chunk sizes, hide sources on refusals, support several PDFs).
+Retrieve more chunks for broad questions, clean citation marks like [1] out of the text, add OCR for scanned PDFs, and grade answers on a larger question set.
 
 *Test document: Wikipedia article "Artificial intelligence".*
