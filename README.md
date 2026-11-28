@@ -26,7 +26,6 @@ Full table: [evaluation_results.md](evaluation_results.md)
 
 ## Limitations
 - Scanned PDFs (images) are not supported, only PDFs with real text
-- Page numbers are shown even when the app says it can't find the answer
 - Wikipedia citation marks like [1] stay in the text
 - Evaluation covers one document and 10 questions, graded by hand
 - Retrieval sometimes returns related but not exact chunks

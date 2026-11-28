@@ -22,6 +22,11 @@ def get_embedder():
 @st.cache_resource
 def get_client():
     key = os.environ.get("GROQ_API_KEY")
+    if not key:
+        try:
+            key = st.secrets["GROQ_API_KEY"]
+        except Exception:
+            key = None
     return Groq(api_key=key) if key else None
 
 
@@ -66,13 +71,17 @@ def ask(collection, client, question):
             },
         ],
     )
+    answer = response.choices[0].message.content
+    # No sources when the model says the answer isn't in the document
+    if "find that in the document" in answer.lower():
+        return answer, []
     sources = [{"page": m["page"], "text": d[:300]} for d, m in zip(docs, metas)]
-    return response.choices[0].message.content, sources
+    return answer, sources
 
 
 client = get_client()
 if client is None:
-    st.error("GROQ_API_KEY not found. Check your .env file.")
+    st.error("GROQ_API_KEY not found. Check your .env file or Streamlit secrets.")
     st.stop()
 
 uploaded = st.file_uploader("Upload a PDF", type="pdf")
@@ -112,11 +121,12 @@ if question:
             with st.spinner("Thinking..."):
                 answer, sources = ask(st.session_state.collection, client, question)
             st.markdown(answer)
-            pages = sorted({s["page"] for s in sources})
-            st.caption(f"Sources: pages {pages}")
-            with st.expander("Show source text"):
-                for s in sources:
-                    st.markdown(f"**Page {s['page']}**: {s['text']}...")
+            if sources:
+                pages = sorted({s["page"] for s in sources})
+                st.caption(f"Sources: pages {pages}")
+                with st.expander("Show source text"):
+                    for s in sources:
+                        st.markdown(f"**Page {s['page']}**: {s['text']}...")
             st.session_state.messages.append(
                 {"role": "assistant", "content": answer, "sources": sources}
             )
