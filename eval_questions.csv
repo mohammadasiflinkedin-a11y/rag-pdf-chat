@@ -45,3 +45,15 @@ noaa_arctic_excerpt_2025.pdf,What fraction of its 1960s extent is June snow cove
 noaa_arctic_excerpt_2025.pdf,Did the Greenland Ice Sheet lose more or less mass in 2025 than the 2003-24 mean?,Less,9,conceptual,,
 noaa_arctic_excerpt_2025.pdf,What is the total annual budget of the NOAA Arctic Report Card program?,NOT IN DOCUMENT,,not_in_doc,,no budget or funding figures in the text
 noaa_arctic_excerpt_2025.pdf,"What was the average September sea ice extent in 1979, in million square kilometres?",NOT IN DOCUMENT,,not_in_doc,,"1979 mentioned only as a start of data records, not a value"
+nasa_mars2020_launch.pdf,In which month and year was the Perseverance launch press kit issued?,June 2020,1,exact,,
+nasa_mars2020_launch.pdf,What launch vehicle will lift the Mars 2020 spacecraft?,Atlas V 541,23,exact,19,p19 quick facts repeats the launch vehicle
+nasa_mars2020_launch.pdf,Where will Perseverance land on Mars?,Jezero Crater,56,exact,3;4;19,landing site named on 15 pages; p56 is the landing site section
+nasa_mars2020_launch.pdf,How much does the Ingenuity helicopter weigh?,About 4.0 pounds (1.8 kilograms),18,exact,46;48,p46 and p48 repeat the mass
+nasa_mars2020_launch.pdf,What does the Terrain-Relative Navigation system do?,An autopilot that operates during landing and quickly figures out the spacecraft's location,28,conceptual,6;27;35,p28 gives the definition
+nasa_mars2020_launch.pdf,What is Science Goal 1 of the Mars 2020 mission?,Determine whether life ever existed,50,exact,,
+nasa_mars2020_launch.pdf,What does the MOXIE instrument produce from the Martian atmosphere?,Oxygen (by converting carbon dioxide),45,conceptual,46,p45 states the conversion
+nasa_mars2020_launch.pdf,"What is the one-way light time from Mars to Earth on Feb. 18, 2021?",About 10.5 minutes,20,exact,,QUICK FACTS table
+nasa_mars2020_launch.pdf,What power source does the Perseverance rover use?,Multi-Mission Radioisotope Thermoelectric Generator (MMRTG),38,exact,17;39,p38 is the Power section
+nasa_mars2020_launch.pdf,How does the number of cameras on Mars 2020 compare with other interplanetary missions?,It carries more cameras than any interplanetary mission in history,33,exact,7,p7 states the same claim in the intro
+nasa_mars2020_launch.pdf,What is the total cost of the Mars 2020 mission?,NOT IN DOCUMENT,,not_in_doc,,'cost' appears on 0 pages
+nasa_mars2020_launch.pdf,When will humans first land on Mars?,NOT IN DOCUMENT,,not_in_doc,,'humans first land' appears on 0 pages
