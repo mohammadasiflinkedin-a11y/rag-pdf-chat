@@ -69,3 +69,15 @@ nih_sleep.pdf,What is sleep paralysis?,Temporary inability to move when falling 
 nih_sleep.pdf,Where do you find a sleep center?,Through your doctor or the sleep center directory,62,conceptual,,
 nih_sleep.pdf,How does a smartwatch measure sleep stages?,NOT IN DOCUMENT,,not_in_doc,,wearable tech not covered
 nih_sleep.pdf,WEARABLE_REFUSAL,NOT IN DOCUMENT,,not_in_doc,,placeholder
+fed_monetary_policy_report_2026_07.pdf,In which month and year was this Monetary Policy Report issued?,July 2026,1,exact,,
+fed_monetary_policy_report_2026_07.pdf,What target range for the federal funds rate has the FOMC maintained?,3½ to 3¾ percent,9,exact,,
+fed_monetary_policy_report_2026_07.pdf,How does the report describe inflation this year?,Risen and remains elevated relative to the Committee's 2 percent goal,9,conceptual,10;11;12,inflation discussed across p9-12
+fed_monetary_policy_report_2026_07.pdf,What does Box 1 cover?,Employment and Earnings across Demographic Groups,20,exact,21;22;23,Box 1 continues on p21-23
+fed_monetary_policy_report_2026_07.pdf,What does Box 2 cover?,Developments Related to Financial Stability,38,exact,39,Box 2 continues on p39
+fed_monetary_policy_report_2026_07.pdf,What does the report say about consumer spending growth?,Slowed following two years of robust gains,28,conceptual,27,p27 mentions consumer spending
+fed_monetary_policy_report_2026_07.pdf,What does Box 3 cover?,Developments in the Federal Reserve's Balance Sheet and Money Markets,40,exact,,
+fed_monetary_policy_report_2026_07.pdf,What does Box 4 cover?,Monetary Policy Rules in the Current Environment,50,exact,,
+fed_monetary_policy_report_2026_07.pdf,What is one of the Committee's two goals?,Maximum employment,6,exact,,
+fed_monetary_policy_report_2026_07.pdf,What table appears in the Summary of Economic Projections?,Table 1. Economic projections of Federal Reserve Board members,53,exact,55;57;59,"SEP tables on p55, 57, 59"
+fed_monetary_policy_report_2026_07.pdf,What is the Federal Reserve's annual operating budget?,NOT IN DOCUMENT,,not_in_doc,,'operating budget' on 0 pages
+fed_monetary_policy_report_2026_07.pdf,What is the Fed's 2027 GDP growth forecast?,NOT IN DOCUMENT,,not_in_doc,,'2027 GDP' on 0 pages
