@@ -44,3 +44,13 @@ streamlit run app.py
 Retrieve more chunks for broad questions, clean citation marks like [1] out of the text, add OCR for scanned PDFs, and grade answers on a larger question set.
 
 *Test document: Wikipedia article "Artificial intelligence".*
+## Chunk-size experiment
+I tested three chunk sizes on 7 questions about one document (the Wikipedia article "Artificial intelligence") and checked whether the right passage appeared in the top 3 retrieved chunks.
+
+| Chunk size | Chunks | Hits (top 3) | Hit rate |
+|---|---|---|---|
+| 100 | 407 | 6/7 | 86% |
+| 200 | 212 | 7/7 | 100% |
+| 400 | 111 | 7/7 | 100% |
+
+Smallest chunks missed one question. 200 and 400 both found every answer, so this test can't separate them. Limitation: only 7 questions on one document, so treat this as a sanity check, not a benchmark.
