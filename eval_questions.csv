@@ -33,3 +33,15 @@ arxiv_llm_survey.pdf,What benchmark datasets are listed in Table II under LLM Da
 arxiv_llm_survey.pdf,"What table compares world knowledge across models like BLOOM on TriviaQA, NaturalQ, WebQ, and ARC?",Table VII,34,exact,33,
 arxiv_llm_survey.pdf,What is the monthly subscription price for ChatGPT Plus?,NOT IN DOCUMENT,,not_in_doc,,pricing word absent from the text
 arxiv_llm_survey.pdf,"What is the exact API pricing per 1,000 tokens for deploying GPT-4?",NOT IN DOCUMENT,,not_in_doc,,no token pricing anywhere in the text
+noaa_arctic_excerpt_2025.pdf,What is the DOI of the Arctic Report Card 2025?,10.25923/nrzf-j897,1,exact,,
+noaa_arctic_excerpt_2025.pdf,Who are the three editors of the Arctic Report Card 2025?,"Druckenmiller, Thoman, and Moon",2,exact,1,p1 cover repeats the editors
+noaa_arctic_excerpt_2025.pdf,What does Table 1 on page 12 chronicle?,Selected ecological events across the 20 editions of the Arctic Report Card since 2006,12,conceptual,,
+noaa_arctic_excerpt_2025.pdf,Which month in 2025 had a maximum sea ice extent that was the lowest in the 47-year satellite record?,March,9,exact,,
+noaa_arctic_excerpt_2025.pdf,What was the rank of September 2025's minimum sea ice extent?,10th lowest,9,exact,4,p4 headline repeats the 10th-lowest figure
+noaa_arctic_excerpt_2025.pdf,"Compared with 2005, how much smaller was the end-of-summer 2025 sea ice extent?",28% smaller,9,exact,,
+noaa_arctic_excerpt_2025.pdf,What does Fig. 2 on page 8 show?,A sample of notable events and important topics from across the Arctic,8,conceptual,,
+noaa_arctic_excerpt_2025.pdf,What precipitation record did the 2024/25 water year set?,Record-high precipitation averaged for the entire year and for spring,9,conceptual,,
+noaa_arctic_excerpt_2025.pdf,What fraction of its 1960s extent is June snow cover now at?,50%,9,exact,,
+noaa_arctic_excerpt_2025.pdf,Did the Greenland Ice Sheet lose more or less mass in 2025 than the 2003-24 mean?,Less,9,conceptual,,
+noaa_arctic_excerpt_2025.pdf,What is the total annual budget of the NOAA Arctic Report Card program?,NOT IN DOCUMENT,,not_in_doc,,no budget or funding figures in the text
+noaa_arctic_excerpt_2025.pdf,"What was the average September sea ice extent in 1979, in million square kilometres?",NOT IN DOCUMENT,,not_in_doc,,"1979 mentioned only as a start of data records, not a value"
