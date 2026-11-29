@@ -1,0 +1,4 @@
+doc,title,url,licence_note,sha256
+irs_pub501_2025.pdf,IRS Publication 501 (2025),https://www.irs.gov/pub/irs-pdf/p501.pdf,TO FILL: copy exact wording from IRS site,288b62a4917f3bc3df0bade7a22c23a8ae648ba9eb5086df5b8b50e881148ff6
+nist_csf_2_0.pdf,NIST Cybersecurity Framework 2.0 (CSWP 29),https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf,TO FILL: copy exact wording from NIST page,3c31f46fee98cac0c4323453e5109291a213b4de7fef8c058af9bf67f717433c
+arxiv_llm_survey.pdf,Large Language Models: A Survey (arXiv:2402.06196v1),https://arxiv.org/pdf/2402.06196v1,Creative Commons Attribution 4.0 International (CC BY 4.0),239e3f03535abc642403438cd9e43d0183aac32657d53e09e00b8c2e995785fa
