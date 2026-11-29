@@ -57,3 +57,15 @@ nasa_mars2020_launch.pdf,What power source does the Perseverance rover use?,Mult
 nasa_mars2020_launch.pdf,How does the number of cameras on Mars 2020 compare with other interplanetary missions?,It carries more cameras than any interplanetary mission in history,33,exact,7,p7 states the same claim in the intro
 nasa_mars2020_launch.pdf,What is the total cost of the Mars 2020 mission?,NOT IN DOCUMENT,,not_in_doc,,'cost' appears on 0 pages
 nasa_mars2020_launch.pdf,When will humans first land on Mars?,NOT IN DOCUMENT,,not_in_doc,,'humans first land' appears on 0 pages
+nih_sleep.pdf,What is the NIH publication number?,11-5271,3,exact,,
+nih_sleep.pdf,What stage of sleep is described as 'very deep'?,Stage 3,11,exact,,
+nih_sleep.pdf,What does melatonin do?,Causes drowsiness,17,conceptual,,
+nih_sleep.pdf,What happened to sleep-deprived volunteers given the flu vaccine?,Produced less than half as many flu antibodies,21,exact,,
+nih_sleep.pdf,What is Myth 1?,Sleep is a time when your body and brain shut down,28,conceptual,,
+nih_sleep.pdf,What is the hallmark of sleep apnea?,"Loud, frequent snoring with pauses in breathing",37,exact,30,p30 also mentions it
+nih_sleep.pdf,What does CPAP stand for?,Continuous positive airway pressure,48,exact,49,p49 repeats it
+nih_sleep.pdf,What causes restless legs syndrome symptoms?,Unpleasant prickling or tingling in legs,53,conceptual,,
+nih_sleep.pdf,What is sleep paralysis?,Temporary inability to move when falling asleep or waking,56,exact,57;58,"also on p57, p58"
+nih_sleep.pdf,Where do you find a sleep center?,Through your doctor or the sleep center directory,62,conceptual,,
+nih_sleep.pdf,How does a smartwatch measure sleep stages?,NOT IN DOCUMENT,,not_in_doc,,wearable tech not covered
+nih_sleep.pdf,WEARABLE_REFUSAL,NOT IN DOCUMENT,,not_in_doc,,placeholder
