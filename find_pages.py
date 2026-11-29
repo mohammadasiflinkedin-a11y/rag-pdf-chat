@@ -1,6 +1,6 @@
-import re, sys
+import re, sys, unicodedata
 name, phrase = sys.argv[1], sys.argv[2]
-raw = open(f"eval_docs/{name}.txt", encoding="utf-8").read()
+raw = unicodedata.normalize("NFKC", open(f"eval_docs/{name}.txt", encoding="utf-8").read())
 parts = re.split(r"\n=== PDF PAGE (\d+) ===\n", raw)
 pat = re.compile(r"\s*".join(re.escape(w) for w in phrase.split()), re.I)
 hits = 0
