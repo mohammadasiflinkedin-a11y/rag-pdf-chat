@@ -33,7 +33,7 @@ arxiv_llm_survey.pdf,What benchmark datasets are listed in Table II under LLM Da
 arxiv_llm_survey.pdf,"What table compares world knowledge across models like BLOOM on TriviaQA, NaturalQ, WebQ, and ARC?",Table VII,34,exact,33,
 arxiv_llm_survey.pdf,What is the monthly subscription price for ChatGPT Plus?,NOT IN DOCUMENT,,not_in_doc,,pricing word absent from the text
 arxiv_llm_survey.pdf,"What is the exact API pricing per 1,000 tokens for deploying GPT-4?",NOT IN DOCUMENT,,not_in_doc,,no token pricing anywhere in the text
-noaa_arctic_excerpt_2025.pdf,What is the DOI of the Arctic Report Card 2025?,10.25923/nrzf-j897,1,exact,,
+noaa_arctic_excerpt_2025.pdf,What is the DOI of the Arctic Report Card 2025?,10.25923/nrzf-j897,1,exact,2;7,"v1 label fix: added p2 (citation line) and p7 (exec summary header), both give DOI 10.25923/nrzf-j897"
 noaa_arctic_excerpt_2025.pdf,Who are the three editors of the Arctic Report Card 2025?,"Druckenmiller, Thoman, and Moon",2,exact,1,p1 cover repeats the editors
 noaa_arctic_excerpt_2025.pdf,What does Table 1 on page 12 chronicle?,Selected ecological events across the 20 editions of the Arctic Report Card since 2006,12,conceptual,,
 noaa_arctic_excerpt_2025.pdf,Which month in 2025 had a maximum sea ice extent that was the lowest in the 47-year satellite record?,March,9,exact,,
@@ -42,7 +42,7 @@ noaa_arctic_excerpt_2025.pdf,"Compared with 2005, how much smaller was the end-o
 noaa_arctic_excerpt_2025.pdf,What does Fig. 2 on page 8 show?,A sample of notable events and important topics from across the Arctic,8,conceptual,,
 noaa_arctic_excerpt_2025.pdf,What precipitation record did the 2024/25 water year set?,Record-high precipitation averaged for the entire year and for spring,9,conceptual,,
 noaa_arctic_excerpt_2025.pdf,What fraction of its 1960s extent is June snow cover now at?,50%,9,exact,,
-noaa_arctic_excerpt_2025.pdf,Did the Greenland Ice Sheet lose more or less mass in 2025 than the 2003-24 mean?,Less,9,conceptual,,
+noaa_arctic_excerpt_2025.pdf,Did the Greenland Ice Sheet lose more or less mass in 2025 than the 2003-24 mean?,Less,9,conceptual,36,v1 label fix: added p36 (Greenland chapter headlines state -129 Gt vs -219 Gt average); read the page
 noaa_arctic_excerpt_2025.pdf,What is the total annual budget of the NOAA Arctic Report Card program?,NOT IN DOCUMENT,,not_in_doc,,no budget or funding figures in the text
 noaa_arctic_excerpt_2025.pdf,"What was the average September sea ice extent in 1979, in million square kilometres?",NOT IN DOCUMENT,,not_in_doc,,"1979 mentioned only as a start of data records, not a value"
 nasa_mars2020_launch.pdf,In which month and year was the Perseverance launch press kit issued?,June 2020,1,exact,,
@@ -57,18 +57,18 @@ nasa_mars2020_launch.pdf,What power source does the Perseverance rover use?,Mult
 nasa_mars2020_launch.pdf,How does the number of cameras on Mars 2020 compare with other interplanetary missions?,It carries more cameras than any interplanetary mission in history,33,exact,7,p7 states the same claim in the intro
 nasa_mars2020_launch.pdf,What is the total cost of the Mars 2020 mission?,NOT IN DOCUMENT,,not_in_doc,,'cost' appears on 0 pages
 nasa_mars2020_launch.pdf,When will humans first land on Mars?,NOT IN DOCUMENT,,not_in_doc,,'humans first land' appears on 0 pages
-nih_sleep.pdf,What is the NIH publication number?,11-5271,3,exact,,
-nih_sleep.pdf,What stage of sleep is described as 'very deep'?,Stage 3,11,exact,,
-nih_sleep.pdf,What does melatonin do?,Causes drowsiness,17,conceptual,,
-nih_sleep.pdf,What happened to sleep-deprived volunteers given the flu vaccine?,Produced less than half as many flu antibodies,21,exact,,
-nih_sleep.pdf,What is Myth 1?,Sleep is a time when your body and brain shut down,28,conceptual,,
-nih_sleep.pdf,What is the hallmark of sleep apnea?,"Loud, frequent snoring with pauses in breathing",37,exact,30,p30 also mentions it
-nih_sleep.pdf,What does CPAP stand for?,Continuous positive airway pressure,48,exact,49,p49 repeats it
-nih_sleep.pdf,What causes restless legs syndrome symptoms?,Unpleasant prickling or tingling in legs,53,conceptual,,
-nih_sleep.pdf,What is sleep paralysis?,Temporary inability to move when falling asleep or waking,56,exact,57;58,"also on p57, p58"
-nih_sleep.pdf,Where do you find a sleep center?,Through your doctor or the sleep center directory,62,conceptual,,
-nih_sleep.pdf,How does a smartwatch measure sleep stages?,NOT IN DOCUMENT,,not_in_doc,,wearable tech not covered
-nih_sleep.pdf,WEARABLE_REFUSAL,NOT IN DOCUMENT,,not_in_doc,,placeholder
+nih_healthy_sleep.pdf,What is the NIH publication number?,11-5271,3,exact,,
+nih_healthy_sleep.pdf,What stage of sleep is described as 'very deep'?,Stage 3,11,exact,,
+nih_healthy_sleep.pdf,What does melatonin do?,Causes drowsiness,17,conceptual,,
+nih_healthy_sleep.pdf,What happened to sleep-deprived volunteers given the flu vaccine?,Produced less than half as many flu antibodies,21,exact,,
+nih_healthy_sleep.pdf,What is Myth 1?,Sleep is a time when your body and brain shut down,28,conceptual,,
+nih_healthy_sleep.pdf,What is the hallmark of sleep apnea?,"Loud, frequent snoring with pauses in breathing",37,exact,30,p30 also mentions it
+nih_healthy_sleep.pdf,What does CPAP stand for?,Continuous positive airway pressure,48,exact,49,p49 repeats it
+nih_healthy_sleep.pdf,What causes restless legs syndrome symptoms?,Unpleasant prickling or tingling in legs,53,conceptual,,
+nih_healthy_sleep.pdf,What is sleep paralysis?,Temporary inability to move when falling asleep or waking,56,exact,57;58,"also on p57, p58"
+nih_healthy_sleep.pdf,Where do you find a sleep center?,Through your doctor or the sleep center directory,62,conceptual,,
+nih_healthy_sleep.pdf,How does a smartwatch measure sleep stages?,NOT IN DOCUMENT,,not_in_doc,,wearable tech not covered
+nih_healthy_sleep.pdf,Can drinking alcohol before bed improve sleep quality?,NOT IN DOCUMENT,,not_in_doc,,alcohol effects on sleep not covered
 fed_monetary_policy_report_2026_07.pdf,In which month and year was this Monetary Policy Report issued?,July 2026,1,exact,,
 fed_monetary_policy_report_2026_07.pdf,What target range for the federal funds rate has the FOMC maintained?,3½ to 3¾ percent,9,exact,,
 fed_monetary_policy_report_2026_07.pdf,How does the report describe inflation this year?,Risen and remains elevated relative to the Committee's 2 percent goal,9,conceptual,10;11;12,inflation discussed across p9-12
@@ -81,3 +81,5 @@ fed_monetary_policy_report_2026_07.pdf,What is one of the Committee's two goals?
 fed_monetary_policy_report_2026_07.pdf,What table appears in the Summary of Economic Projections?,Table 1. Economic projections of Federal Reserve Board members,53,exact,55;57;59,"SEP tables on p55, 57, 59"
 fed_monetary_policy_report_2026_07.pdf,What is the Federal Reserve's annual operating budget?,NOT IN DOCUMENT,,not_in_doc,,'operating budget' on 0 pages
 fed_monetary_policy_report_2026_07.pdf,What is the Fed's 2027 GDP growth forecast?,NOT IN DOCUMENT,,not_in_doc,,'2027 GDP' on 0 pages
+irs_pub501_2025.pdf,What is the standard deduction for head of household in the 2019 tax year?,NOT IN DOCUMENT,,not_in_doc,,2019 tax year not in 2025 pub
+nist_csf_2_0.pdf,What are the exact password complexity requirements in NIST SP 800-63B?,NOT IN DOCUMENT,,not_in_doc,,800-63 is a separate document
